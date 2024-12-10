@@ -1,0 +1,1 @@
+# Programmable Logic Controllers (PLCs) are small industrial computers with modular components designed to automate customized control processes
